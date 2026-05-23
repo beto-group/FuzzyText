@@ -200,4 +200,4 @@ const FuzzyText = ({
   return <canvas ref={canvasRef} />;
 };
 
-export default FuzzyText;
+return { App: FuzzyText };

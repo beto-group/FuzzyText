@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="https://beto.group/beto-icon.png" width="100" />
   <h1>FUZZY TEXT</h1>
